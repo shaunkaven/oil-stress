@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-06-01T12:00:00Z",
+  "latest_eia_report_week_end": "2026-05-22",
+  "latest_eia_release_date": "2026-05-28",
+  "latest_successful_refresh_utc": "2026-06-01T11:55:00Z",
+  "sources": [
+    {
+      "source_id": "eia_wpsr",
+      "confidence": "OFFICIAL",
+      "enabled": true,
+      "status": "fresh",
+      "last_success_utc": "2026-05-28T14:35:00Z",
+      "latest_period": "2026-05-22",
+      "latest_raw_file": "fixture://eia_wpsr/table1.csv",
+      "warnings": []
+    },
+    {
+      "source_id": "fred",
+      "confidence": "MARKET",
+      "enabled": false,
+      "status": "disabled",
+      "last_success_utc": null,
+      "latest_period": null,
+      "latest_raw_file": null,
+      "warnings": [
+        "Market provider fixture is disabled until FRED ingestion is implemented."
+      ]
+    },
+    {
+      "source_id": "portwatch",
+      "confidence": "SHIPPING_ESTIMATE",
+      "enabled": false,
+      "status": "disabled",
+      "last_success_utc": null,
+      "latest_period": null,
+      "latest_raw_file": null,
+      "warnings": [
+        "Shipping fixture is disabled until PortWatch ingestion is implemented."
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "fixture-seed",
+      "last_status": "success",
+      "last_run_utc": "2026-06-01T11:55:00Z",
+      "duration_seconds": 0.2
+    }
+  ],
+  "warnings": [
+    "Development fixture data is loaded. Run scheduled ingestion before production use."
+  ]
+}
+

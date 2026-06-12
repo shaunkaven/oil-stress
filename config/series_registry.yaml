@@ -1,0 +1,297 @@
+metrics:
+  spr_crude_stocks:
+    label: "SPR Crude Stocks"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCSSTUS1.W"
+    eia_source_key: "WCSSTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCSSTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  commercial_crude_ex_spr:
+    label: "Commercial Crude Stocks Excluding SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCESTUS1.W"
+    eia_source_key: "WCESTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    comparability_start: "2016-10-07"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  commercial_crude_ex_spr_padd1:
+    label: "PADD 1 East Coast Commercial Crude Stocks Excluding SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCESTP11.W"
+    eia_source_key: "WCESTP11"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCESTP11w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  commercial_crude_ex_spr_padd2:
+    label: "PADD 2 Midwest Commercial Crude Stocks Excluding SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCESTP21.W"
+    eia_source_key: "WCESTP21"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCESTP21w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  commercial_crude_ex_spr_padd3:
+    label: "PADD 3 Gulf Coast Commercial Crude Stocks Excluding SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCESTP31.W"
+    eia_source_key: "WCESTP31"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCESTP31w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  commercial_crude_ex_spr_padd4:
+    label: "PADD 4 Rocky Mountain Commercial Crude Stocks Excluding SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCESTP41.W"
+    eia_source_key: "WCESTP41"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCESTP41w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  commercial_crude_ex_spr_padd5:
+    label: "PADD 5 West Coast Commercial Crude Stocks Excluding SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCESTP51.W"
+    eia_source_key: "WCESTP51"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCESTP51w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  total_crude_including_spr:
+    label: "Total Crude Stocks Including SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCRSTUS1.W"
+    eia_source_key: "WCRSTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCRSTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  cushing_crude_stocks:
+    label: "Cushing, OK Crude Stocks"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.W_EPC0_SAX_YCUOK_MBBL.W"
+    eia_source_key: "W_EPC0_SAX_YCUOK_MBBL"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/W_EPC0_SAX_YCUOK_MBBLw.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  gasoline_stocks:
+    label: "Total Motor Gasoline Stocks"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WGTSTUS1.W"
+    eia_source_key: "WGTSTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WGTSTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  distillate_stocks:
+    label: "Distillate Fuel Oil Stocks"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WDISTUS1.W"
+    eia_source_key: "WDISTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WDISTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  jet_fuel_stocks:
+    label: "Kerosene-Type Jet Fuel Stocks"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WKJSTUS1.W"
+    eia_source_key: "WKJSTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WKJSTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: false
+    include_in_stress_chart: true
+
+  total_petroleum_including_spr:
+    label: "Total Crude Oil and Petroleum Products Including SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WTTSTUS1.W"
+    eia_source_key: "WTTSTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WTTSTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  total_petroleum_excluding_spr:
+    label: "Total Crude Oil and Petroleum Products Excluding SPR"
+    category: "inventory"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WTESTUS1.W"
+    eia_source_key: "WTESTUS1"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WTESTUS1w.xls"
+    unit_source: "Mbbl"
+    unit_display: "MMbbl"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+    include_in_stress_chart: true
+
+  crude_production:
+    label: "U.S. Crude Oil Field Production"
+    category: "flow"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCRFPUS2.W"
+    eia_source_key: "WCRFPUS2"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCRFPUS2w.xls"
+    unit_source: "kb/d"
+    unit_display: "mb/d"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+
+  crude_imports_total:
+    label: "U.S. Crude Imports"
+    category: "flow"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCRIMUS2.W"
+    eia_source_key: "WCRIMUS2"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCRIMUS2w.xls"
+    unit_source: "kb/d"
+    unit_display: "mb/d"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+
+  crude_exports:
+    label: "U.S. Crude Exports"
+    category: "flow"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCREXUS2.W"
+    eia_source_key: "WCREXUS2"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCREXUS2w.xls"
+    unit_source: "kb/d"
+    unit_display: "mb/d"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+
+  refinery_crude_inputs:
+    label: "Refinery Crude Inputs"
+    category: "flow"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WCRRIUS2.W"
+    eia_source_key: "WCRRIUS2"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WCRRIUS2w.xls"
+    unit_source: "kb/d"
+    unit_display: "mb/d"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+
+  refinery_utilization:
+    label: "Refinery Operable Capacity Utilization"
+    category: "refining"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WPULEUS3.W"
+    eia_source_key: "WPULEUS3"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WPULEUS3w.xls"
+    unit_source: "percent"
+    unit_display: "percent"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+
+  total_product_supplied:
+    label: "Total Petroleum Product Supplied"
+    category: "flow"
+    source_priority: ["eia_open_data", "eia_dnav_xls", "eia_wpsr"]
+    eia_series_id: "PET.WRPUPUS2.W"
+    eia_source_key: "WRPUPUS2"
+    dnav_xls_url: "https://www.eia.gov/dnav/pet/hist_xls/WRPUPUS2w.xls"
+    unit_source: "kb/d"
+    unit_display: "mb/d"
+    cadence: "weekly"
+    confidence: "OFFICIAL"
+    include_in_kpis: true
+
+  wti_spot:
+    label: "WTI Spot Price"
+    category: "market"
+    source_priority: ["fred"]
+    fred_series_id: "DCOILWTICO"
+    unit_source: "USD/bbl"
+    unit_display: "USD/bbl"
+    cadence: "daily"
+    confidence: "MARKET"
+    include_in_market_strip: true
+
+  brent_spot:
+    label: "Brent Spot Price"
+    category: "market"
+    source_priority: ["fred"]
+    fred_series_id: "DCOILBRENTEU"
+    unit_source: "USD/bbl"
+    unit_display: "USD/bbl"
+    cadence: "daily"
+    confidence: "MARKET"
+    include_in_market_strip: true

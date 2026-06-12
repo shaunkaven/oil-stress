@@ -1,0 +1,14 @@
+alerts:
+  low_percentile:
+    watch: 25
+    warning: 10
+    critical: 5
+  weeks_to_floor:
+    watch: 12
+    warning: 8
+    critical: 4
+  stale_source_days:
+    official_eia: 10
+    market: 3
+    shipping: 3
+

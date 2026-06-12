@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oilstress"
+version = "0.1.0"
+description = "Internal backend for the U.S. Oil Buffer Stress Monitor"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "pydantic-settings",
+  "orjson",
+  "PyYAML",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "pytest-cov",
+]
+
+[project.scripts]
+oilstress = "oilstress.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["oilstress*"]
+exclude = ["data*", "tests*"]
+
+[tool.setuptools.package-data]
+oilstress = ["fixtures/README.md", "fixtures/derived_latest/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

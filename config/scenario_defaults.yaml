@@ -1,0 +1,40 @@
+scenario_bounds:
+  hormuz_disruption_pct:
+    min: 0
+    max: 100
+    step: 5
+  duration_weeks:
+    min: 1
+    max: 52
+  spr_release_mbd:
+    min: 0
+    max: 4
+
+presets:
+  current_baseline:
+    label: "Current baseline"
+    hormuz_disruption_pct: 0
+    duration_weeks: 8
+    import_loss_mbd: 0
+    spr_release_mbd: 0
+    export_reduction_mbd: 0
+    refinery_run_cut_pct: 0
+
+  moderate_hormuz_disruption:
+    label: "Moderate Hormuz disruption"
+    hormuz_disruption_pct: 25
+    duration_weeks: 8
+    import_loss_mbd: 0.35
+    spr_release_mbd: 0.5
+    export_reduction_mbd: 0.1
+    refinery_run_cut_pct: 2
+
+  severe_hormuz_disruption:
+    label: "Severe Hormuz disruption"
+    hormuz_disruption_pct: 60
+    duration_weeks: 12
+    import_loss_mbd: 0.9
+    spr_release_mbd: 1.0
+    export_reduction_mbd: 0.25
+    refinery_run_cut_pct: 5
+

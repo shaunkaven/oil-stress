@@ -1,0 +1,10 @@
+[Unit]
+Description=Run U.S. Oil Buffer Stress Monitor derivation daily
+
+[Timer]
+OnCalendar=*-*-* 06:20:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+

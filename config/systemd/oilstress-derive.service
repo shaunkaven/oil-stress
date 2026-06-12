@@ -1,0 +1,9 @@
+[Unit]
+Description=Derive U.S. Oil Buffer Stress Monitor artifacts
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/oil-stress/backend
+EnvironmentFile=-/etc/oil-stress/oilstress.env
+ExecStart=/opt/oil-stress/backend/.venv/bin/oilstress derive --all
+

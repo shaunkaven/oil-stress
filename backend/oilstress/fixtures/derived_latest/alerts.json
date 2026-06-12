@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-06-01T12:00:00Z",
+  "data_freshness": {
+    "latest_eia_report_week_end": "2026-05-22",
+    "latest_eia_release_date": "2026-05-28",
+    "latest_successful_refresh_utc": "2026-06-01T11:55:00Z",
+    "stale_sources": [],
+    "warnings": [
+      "Development fixture data is loaded."
+    ]
+  },
+  "alerts": [
+    {
+      "alert_id": "fixture-cushing-watch",
+      "severity": "warning",
+      "metric_id": "cushing_crude_stocks",
+      "title": "Cushing below 10th percentile",
+      "message": "Cushing crude fixture value is at the 9th historical percentile.",
+      "triggered_at_utc": "2026-06-01T11:55:00Z",
+      "source_confidence": "DERIVED",
+      "status": "active"
+    },
+    {
+      "alert_id": "fixture-market-disabled",
+      "severity": "info",
+      "metric_id": "market_confirmation",
+      "title": "Market provider disabled",
+      "message": "Market confirmation is unavailable until FRED or another market provider is configured.",
+      "triggered_at_utc": "2026-06-01T11:55:00Z",
+      "source_confidence": "MARKET",
+      "status": "active"
+    }
+  ]
+}
+

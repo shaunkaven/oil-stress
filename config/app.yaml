@@ -1,0 +1,24 @@
+app:
+  name: "U.S. Oil Buffer Stress Monitor"
+  timezone: "America/New_York"
+  data_root: "/var/lib/oil-stress"
+  default_as_of: "latest"
+  default_unit_inventory: "MMbbl"
+  default_unit_flow: "mb/d"
+  default_projection_horizon_weeks: 26
+  allow_scenario_save: true
+  allow_csv_export: true
+  allow_png_export: true
+
+api:
+  host: "127.0.0.1"
+  port: 8710
+  cache_ttl_seconds: 60
+  max_series_points: 10000
+
+frontend:
+  default_metric_group: "core"
+  default_floor_method: "historical_p05"
+  default_draw_rate_method: "4w_avg"
+  show_experimental_badges: true
+

@@ -1,0 +1,127 @@
+{
+  "generated_at_utc": "2026-06-01T12:00:00Z",
+  "data_freshness": {
+    "latest_eia_report_week_end": "2026-05-22",
+    "latest_eia_release_date": "2026-05-28",
+    "latest_successful_refresh_utc": "2026-06-01T11:55:00Z",
+    "stale_sources": [],
+    "warnings": [
+      "Development fixture data is loaded."
+    ]
+  },
+  "default_metric_id": "commercial_crude_ex_spr",
+  "unit": "MMbbl",
+  "series": [
+    {
+      "metric_id": "commercial_crude_ex_spr",
+      "label": "Commercial Crude ex-SPR",
+      "source_confidence": "OFFICIAL",
+      "points": [
+        {
+          "period_end": "2026-04-17",
+          "value": 448.9
+        },
+        {
+          "period_end": "2026-04-24",
+          "value": 447.2
+        },
+        {
+          "period_end": "2026-05-01",
+          "value": 445.9
+        },
+        {
+          "period_end": "2026-05-08",
+          "value": 446.1
+        },
+        {
+          "period_end": "2026-05-15",
+          "value": 445.0
+        },
+        {
+          "period_end": "2026-05-22",
+          "value": 441.7
+        }
+      ],
+      "floor": {
+        "method": "historical_p05",
+        "label": "Historical 5th percentile",
+        "value": 410.2,
+        "source_confidence": "DERIVED"
+      },
+      "projection": [
+        {
+          "period_end": "2026-05-29",
+          "value": 440.6
+        },
+        {
+          "period_end": "2026-06-05",
+          "value": 439.5
+        },
+        {
+          "period_end": "2026-06-12",
+          "value": 438.4
+        },
+        {
+          "period_end": "2026-06-19",
+          "value": 437.3
+        }
+      ]
+    },
+    {
+      "metric_id": "cushing_crude_stocks",
+      "label": "Cushing Crude Stocks",
+      "source_confidence": "OFFICIAL",
+      "points": [
+        {
+          "period_end": "2026-04-17",
+          "value": 34.1
+        },
+        {
+          "period_end": "2026-04-24",
+          "value": 33.7
+        },
+        {
+          "period_end": "2026-05-01",
+          "value": 33.0
+        },
+        {
+          "period_end": "2026-05-08",
+          "value": 32.8
+        },
+        {
+          "period_end": "2026-05-15",
+          "value": 32.1
+        },
+        {
+          "period_end": "2026-05-22",
+          "value": 31.2
+        }
+      ],
+      "floor": {
+        "method": "historical_p05",
+        "label": "Historical 5th percentile",
+        "value": 25.1,
+        "source_confidence": "DERIVED"
+      },
+      "projection": [
+        {
+          "period_end": "2026-05-29",
+          "value": 30.7
+        },
+        {
+          "period_end": "2026-06-05",
+          "value": 30.2
+        },
+        {
+          "period_end": "2026-06-12",
+          "value": 29.7
+        },
+        {
+          "period_end": "2026-06-19",
+          "value": 29.2
+        }
+      ]
+    }
+  ]
+}
+

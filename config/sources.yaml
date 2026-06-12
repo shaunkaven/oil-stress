@@ -1,0 +1,58 @@
+sources:
+  eia_open_data:
+    label: "U.S. Energy Information Administration Open Data"
+    confidence: "OFFICIAL"
+    base_url: "https://api.eia.gov/v2"
+    cadence: "weekly/monthly/daily depending on series"
+    requires_key: true
+    fallback: "eia_dnav_xls"
+
+  eia_wpsr:
+    label: "EIA Weekly Petroleum Status Report"
+    confidence: "OFFICIAL"
+    base_url: "https://www.eia.gov/petroleum/supply/weekly/"
+    raw_base_url: "https://ir.eia.gov/wpsr"
+    cadence: "weekly"
+    release_timezone: "America/New_York"
+    standard_release_time: "10:30"
+
+  eia_dnav_xls:
+    label: "EIA dnav petroleum legacy XLS"
+    confidence: "OFFICIAL"
+    base_url: "https://www.eia.gov/dnav/pet"
+    cadence: "weekly/monthly depending on series"
+
+  eia_storage_capacity:
+    label: "EIA Working and Net Available Shell Storage Capacity"
+    confidence: "OFFICIAL"
+    base_url: "https://www.eia.gov/petroleum/storagecapacity/"
+    cadence: "static latest available baseline"
+    discontinued_after: "2024-03-01"
+    note: "EIA discontinued this report after the March 2024 release; the tool uses it as a static crude working-capacity baseline."
+
+  doe_spr:
+    label: "U.S. Department of Energy Strategic Petroleum Reserve"
+    confidence: "OFFICIAL"
+    cadence: "periodic"
+
+  api_wsb:
+    label: "American Petroleum Institute Weekly Statistical Bulletin"
+    confidence: "PREVIEW"
+    cadence: "weekly"
+    requires_subscription: true
+
+  fred:
+    label: "FRED / Federal Reserve Bank of St. Louis"
+    confidence: "MARKET"
+    base_url: "https://api.stlouisfed.org/fred"
+    cadence: "daily"
+    requires_key: true
+
+  portwatch:
+    label: "IMF PortWatch"
+    confidence: "SHIPPING_ESTIMATE"
+    urls:
+      home: "https://portwatch.imf.org/"
+      hormuz: "https://portwatch.imf.org/pages/chokepoint6"
+    cadence: "daily/regular"
+    note: "AIS-based estimates can be affected by GPS jamming, AIS spoofing, and vessels going dark."

@@ -1,0 +1,16 @@
+[Unit]
+Description=U.S. Oil Buffer Stress Monitor API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/oil-stress/backend
+EnvironmentFile=-/etc/oil-stress/oilstress.env
+ExecStart=/opt/oil-stress/backend/.venv/bin/uvicorn oilstress.api.app:create_app --factory --host 127.0.0.1 --port 8710
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+

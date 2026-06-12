@@ -1,0 +1,14 @@
+floors:
+  commercial_crude_ex_spr:
+    operational:
+      value: 410.0
+      unit: "MMbbl"
+      confidence: "CONFIG_ASSUMPTION"
+      note: "Initial placeholder assumption pending historical derivation."
+  cushing_crude_stocks:
+    operational:
+      value: 22.0
+      unit: "MMbbl"
+      confidence: "CONFIG_ASSUMPTION"
+      note: "Initial placeholder assumption pending historical derivation."
+
